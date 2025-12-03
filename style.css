@@ -1,0 +1,248 @@
+@font-face {
+  font-family: "JoyfulStory";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_two@1.0/OTEnjoystoriesBA.woff")
+    format("woff");
+  font-weight: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GMarketSansLight";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansLight.woff")
+    format("woff");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GMarketSansBold";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff")
+    format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+body {
+  background-color: #004a0c;
+  font-family: "GMarketSansLight";
+}
+
+.main-title {
+  position: relative;
+  margin-top: clamp(60px, 12vh, 200px);
+  min-height: clamp(220px, 28vh, 360px);
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.clock {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(260px, 30vw);
+  height: auto;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(560px, 60vw);
+  height: auto;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.quote {
+  color: #f5df4d;
+  font-family: "JoyfulStory";
+  font-size: 2.25rem;
+  text-align: center;
+  margin-top: 12px;
+}
+
+.quote-wrapper p {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #ffffff;
+  font-family: "GMarketSansLight";
+  font-size: 1.125rem;
+  text-align: center;
+  z-index: 3;
+  margin: 0;
+  width: 80%;
+  max-width: 520px;
+  line-height: 1.4;
+  padding: 0 10px;
+}
+
+.quote-wrapper {
+  position: relative;
+  margin: 24px auto;
+  max-width: 760px;
+  width: min(100%, 760px);
+}
+
+.quote-bg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  opacity: 0.2;
+  margin: 0 auto;
+}
+
+p {
+  color: #ffffff;
+  font-family: "GmarketSansLight";
+  font-size: 1.125rem;
+  text-align: center;
+}
+
+span {
+  color: #ffffff;
+  font-family: "GmarketSansBold";
+  font-size: 4.5rem;
+}
+
+.input-field {
+  display: inline-block;
+  background: #ffffff;
+  width: auto;
+  height: auto;
+  border-radius: 7px;
+  padding: 6px 10px;
+  margin: 0 6px;
+  font-family: inherit;
+  font-size: inherit;
+  vertical-align: middle;
+  color: #6b6b6b;
+}
+
+.container-click {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  margin: 28px auto 12px;
+}
+
+.btn-training_hour {
+  background-color: #fcee21;
+  color: #5b2386;
+  font-size: 1.5rem;
+  border-radius: 56px;
+  font-weight: 700;
+  text-align: center;
+  width: min(90vw, 565px);
+  height: 66px;
+  margin: 0;
+  display: block;
+}
+
+.click {
+  position: absolute;
+  left: 100%;
+  margin-left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 64px;
+  height: 72px;
+}
+
+.btn-training {
+  background-color: #fcee21;
+  color: #5b2386;
+  font-size: 1.5rem;
+  border-radius: 56px;
+  font-weight: 700;
+  text-align: center;
+  width: min(90%, 356px);
+  height: 66px;
+  margin: 18px auto;
+  display: block;
+}
+
+.btn-sharing {
+  background-color: #ffffff;
+  color: #5b2386;
+  font-size: 1.5rem;
+  border-radius: 56px;
+  font-weight: 700;
+  text-align: center;
+  width: min(90%, 191px);
+  height: 66px;
+  margin: 18px auto;
+  display: block;
+}
+
+.button-row {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  margin-top: 6px;
+}
+
+.button-row .btn-training,
+.button-row .btn-sharing {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .clock {
+    width: 125px;
+    height: 126px;
+  }
+  .title {
+    width: 267px;
+    height: 53px;
+  }
+  .quote {
+    font-size: 1.5rem;
+  }
+  span {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-title {
+    margin-top: clamp(40px, 10vh, 150px);
+    min-height: clamp(180px, 25vh, 300px);
+  }
+  .quote-wrapper p {
+    font-size: 0.875rem;
+    width: 90%;
+  }
+  .btn-training,
+  .btn-sharing {
+    height: 56px;
+    font-size: 0.875rem;
+  }
+  .btn-training_hour {
+    height: 68px;
+    width: 241px;
+    font-size: 0.875rem;
+  }
+  .click {
+    margin-left: 6px;
+    width: 48px;
+    height: 54px;
+  }
+  .button-row {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 12px;
+    justify-content: center;
+  }
+}
